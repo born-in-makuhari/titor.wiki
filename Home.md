@@ -1,4 +1,5 @@
-Welcome to the titor wiki!
+herokuで起動中
+http://titor.herokuapp.com/
 
 動くまで
 
