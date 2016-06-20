@@ -14,7 +14,7 @@ http://titor.herokuapp.com/
 今のところpipのみ。
 requirements.txtを使う
 
-### パッケージを増やすには
+#### パッケージを増やすには
 
 使うパッケージはrequirements.txtに記録する。
 
@@ -22,8 +22,29 @@ requirements.txtを使う
 
 書かない場合、最新版を使うことになる。
 
-### 必要なパッケージをインストールするには
+#### 必要なパッケージをインストールするには
 
 ```
 pip install -r requirements.txt
 ```
+
+#### requirements.txtを生成するには
+
+
+```
+pip freeze > requirements.txt
+```
+
+↑これで生成できるが、生環境で実行すると
+
+いらないパッケージがドバドバ出てしまうので
+
+- virtualenvを使って**仮想python環境**に切り替えて、
+- 必要最低限のパッケージを`pip install`して、
+- `pip freeze`
+
+するとよいです。
+
+- 参考：　https://devcenter.heroku.com/articles/deploying-python#set-up-a-virtual-environment
+    - 「Set up a vitrual environment」
+    - 「Declare app dependencies」
